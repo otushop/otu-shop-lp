@@ -771,6 +771,89 @@
     font-weight: 600;
   }
 
+
+  /* HERO NOTE */
+  .hero-note {
+    font-size: 12px;
+    color: rgba(255,255,255,0.65);
+    letter-spacing: 0.08em;
+    margin-top: 16px;
+  }
+
+  /* PRODUCT TAGLINE */
+  .product-tagline {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.8;
+    margin-bottom: 12px;
+    font-style: italic;
+  }
+
+  /* REVIEW REQUEST */
+  .review-request-section {
+    background: var(--light-sage);
+    padding: 80px 24px;
+  }
+  .review-request-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .review-request-lead {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 16px;
+    color: var(--deep);
+    line-height: 2;
+    margin-bottom: 48px;
+  }
+  .review-request-steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-bottom: 48px;
+  }
+  @media (max-width: 768px) {
+    .review-request-steps { grid-template-columns: 1fr; }
+  }
+  .review-step {
+    text-align: center;
+    padding: 32px 20px;
+    background: rgba(255,255,255,0.7);
+    border-radius: 4px;
+  }
+  .review-step-num {
+    display: block;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 36px;
+    color: var(--moss);
+    margin-bottom: 16px;
+    line-height: 1;
+  }
+  .review-step-text {
+    font-size: 14px;
+    color: var(--deep);
+    line-height: 2;
+  }
+  .review-request-btn {
+    display: inline-block;
+    background: var(--moss);
+    color: #fff;
+    padding: 16px 48px;
+    font-size: 14px;
+    letter-spacing: 0.1em;
+    text-decoration: none;
+    border-radius: 2px;
+    transition: background 0.3s;
+    margin-bottom: 16px;
+  }
+  .review-request-btn:hover { background: var(--deep); }
+  .review-request-note {
+    font-size: 12px;
+    color: var(--muted);
+  }
+
 </style>
 </head>
 <body>
@@ -781,7 +864,8 @@
   <h1 class="hero-title">アーシング<span>ポット</span></h1>
   <p class="hero-sub">Earthing Pot</p>
   <p class="hero-tagline">おうちで、大地とつながる。<br>素足を置くだけで始まる、新しい癒しの習慣。</p>
-  <a href="https://otu-shop.stores.jp/" class="hero-cta">商品を見る</a>
+  <p class="hero-note">送料無料・丁寧な梱包でお届け</p>
+  <a href="https://otu-shop.stores.jp/" class="hero-cta">アーシングポットを見てみる →</a>
   <div class="scroll-line">scroll</div>
 </div>
 
@@ -970,6 +1054,7 @@
       </div>
       <div class="product-info">
         <p class="product-name">水晶入りアーシングポットキット（芝生タイプ）</p>
+        <p class="product-tagline">やわらかな芝生が、足裏に大地の感覚を届ける。</p>
         <p class="product-price">¥22,800<span>税込・送料無料</span></p>
         <span class="product-cta">詳しく見る</span>
       </div>
@@ -980,6 +1065,7 @@
       </div>
       <div class="product-info">
         <p class="product-name">水晶入りアーシングポットキット（苔タイプ）</p>
+        <p class="product-tagline">しっとりとした苔の緑が、心を静かに整えてくれる。</p>
         <p class="product-price">¥22,800<span>税込・送料無料</span></p>
         <span class="product-cta">詳しく見る</span>
       </div>
@@ -990,6 +1076,7 @@
       </div>
       <div class="product-info">
         <p class="product-name">[ローズクオーツ入り]アーシングポットキット（苔タイプ）</p>
+        <p class="product-tagline">愛と調和のエネルギーをそっと添えた、特別な一鉢。</p>
         <p class="product-price">¥22,800<span>税込・送料無料</span></p>
         <span class="product-cta">詳しく見る</span>
       </div>
@@ -1088,6 +1175,31 @@
       <div class="faq-q">プレゼントとして送ることはできますか？</div>
       <div class="faq-a">はい、ギフトにもご利用いただいています。丁寧に梱包してお届けしますので、大切な方へのプレゼントにも喜ばれています。</div>
     </div>
+  </div>
+</section>
+
+<!-- REVIEW REQUEST -->
+<section class="review-request-section">
+  <div class="review-request-inner fade-in">
+    <p class="section-label" style="text-align:center;">After Purchase</p>
+    <h2 class="section-title" style="text-align:center;">ご購入いただいたお客様へ</h2>
+    <p class="review-request-lead">アーシングポットはいかがでしたか？<br>皆様の感想が、次の方の背中をそっと押してくれます。</p>
+    <div class="review-request-steps">
+      <div class="review-step fade-in">
+        <span class="review-step-num">01</span>
+        <p class="review-step-text">商品が届いたら、まず開封して<br>香りや質感を楽しんでみてください</p>
+      </div>
+      <div class="review-step fade-in">
+        <span class="review-step-num">02</span>
+        <p class="review-step-text">数日使ってみて、変化や気づきを<br>感じたらぜひレビューを投稿してください</p>
+      </div>
+      <div class="review-step fade-in">
+        <span class="review-step-num">03</span>
+        <p class="review-step-text">レビューはSTORESの商品ページから<br>どなたでも投稿できます（1〜5点）</p>
+      </div>
+    </div>
+    <a href="https://otu-shop.stores.jp/" class="review-request-btn fade-in">STORESでレビューを書く</a>
+    <p class="review-request-note">※ご購入済みの方がレビュー投稿対象です</p>
   </div>
 </section>
 
