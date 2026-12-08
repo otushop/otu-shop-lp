@@ -772,6 +772,69 @@
   }
 
 
+
+  /* GIFT SECTION */
+  .gift-section {
+    background: #fff;
+    padding: 80px 24px;
+  }
+  .gift-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .gift-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 24px;
+    margin: 48px 0;
+    text-align: left;
+  }
+  .gift-card {
+    background: var(--light-sage);
+    border-radius: 12px;
+    padding: 28px 24px;
+  }
+  .gift-card-icon {
+    font-size: 28px;
+    margin-bottom: 12px;
+  }
+  .gift-card-title {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--deep);
+    margin-bottom: 8px;
+  }
+  .gift-card-desc {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.8;
+  }
+  .gift-noshi-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin: 32px 0 48px;
+  }
+  .gift-noshi-tag {
+    background: var(--light-sage);
+    border: 1px solid var(--sage);
+    border-radius: 20px;
+    padding: 6px 18px;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 13px;
+    color: var(--deep);
+  }
+  .gift-note {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.8;
+    margin-top: 24px;
+  }
   /* HERO NOTE */
   .hero-note {
     font-size: 12px;
@@ -1175,6 +1238,44 @@
       <div class="faq-q">プレゼントとして送ることはできますか？</div>
       <div class="faq-a">はい、ギフトにもご利用いただいています。丁寧に梱包してお届けしますので、大切な方へのプレゼントにも喜ばれています。</div>
     </div>
+  </div>
+</section>
+
+<!-- GIFT SECTION -->
+<section class="gift-section">
+  <div class="gift-inner fade-in">
+    <p class="section-label" style="text-align:center;">Gift</p>
+    <h2 class="section-title" style="text-align:center;">大切な方へのギフトに</h2>
+    <p class="section-desc" style="text-align:center;">アーシングポットは、誕生日や記念日など<br>大切な方への贈り物にもご利用いただけます。</p>
+
+    <div class="gift-cards">
+      <div class="gift-card">
+        <div class="gift-card-icon">&#128140;</div>
+        <div class="gift-card-title">メッセージカード同梱</div>
+        <div class="gift-card-desc">ご注文時の備考欄に「プレゼント用・お名前：〇〇」とご記入ください。心を込めたメッセージカードを同梱してお届けします。</div>
+      </div>
+      <div class="gift-card">
+        <div class="gift-card-icon">&#127872;</div>
+        <div class="gift-card-title">丁寧なギフト梱包</div>
+        <div class="gift-card-desc">クラフト紙と麻紐を使った温かみのある梱包でお届けします。開封の瞬間から特別な体験をお楽しみいただけます。</div>
+      </div>
+      <div class="gift-card">
+        <div class="gift-card-icon">&#127873;</div>
+        <div class="gift-card-title">熨斗シール対応</div>
+        <div class="gift-card-desc">各種お祝いの熨斗シールをご用意しています。備考欄に「熨斗希望・用途：〇〇」とご記入ください。</div>
+      </div>
+    </div>
+
+    <p class="section-label" style="text-align:center;">対応している熨斗</p>
+    <div class="gift-noshi-list">
+      <span class="gift-noshi-tag">誕生日</span>
+      <span class="gift-noshi-tag">母の日・父の日</span>
+      <span class="gift-noshi-tag">敬老の日</span>
+      <span class="gift-noshi-tag">快気祝い</span>
+      <span class="gift-noshi-tag">引越し祝い</span>
+    </div>
+
+    <p class="gift-note">※ギフト対応は別途¥330（税込）いただいております<br>※メッセージカードの文面はご指定いただけません</p>
   </div>
 </section>
 
